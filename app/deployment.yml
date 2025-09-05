@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: automated-cicd-pipline
-        image: <your-username>/Automated_cicd_pipline:latest # Placeholder
+        image: Padmakar1/Automated_cicd_pipline:latest # Placeholder
         ports:
         - containerPort: 80
 

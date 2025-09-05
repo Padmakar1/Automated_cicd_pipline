@@ -17,7 +17,7 @@ This repository contains the infrastructure and code for a complete CI/CD pipeli
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/<your-username>/Automated_cicd_pipline.git
+    git clone https://github.com/Padmakar1/Automated_cicd_pipline.git
     ```
 2.  **Set up Jenkins:**
     *   Run `docker-compose up -d` to start a local Jenkins instance.

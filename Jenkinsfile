@@ -9,7 +9,7 @@ pipeline {
 
     environment {
         DOCKERHUB_CREDENTIALS = credentials('dockerhub-credentials')
-    DOCKER_IMAGE_NAME = "<your-username>/Automated_cicd_pipline"
+    DOCKER_IMAGE_NAME = "Padmakar1/Automated_cicd_pipline"
         KUBECONFIG = credentials('kubeconfig')
     }
 

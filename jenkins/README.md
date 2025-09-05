@@ -69,7 +69,7 @@ You need to add two sets of credentials to Jenkins:
 4.  In the pipeline configuration page, go to the **Pipeline** section.
 5.  **Definition**: Select **Pipeline script from SCM**.
 6.  **SCM**: Select **Git**.
-7.  **Repository URL**: Enter the URL of your GitHub repository (e.g., `https://github.com/<your-username>/Automated_cicd_pipline.git`).
+7.  **Repository URL**: Enter the URL of your GitHub repository (e.g., `https://github.com/Padmakar1/Automated_cicd_pipline.git`).
 8.  **Script Path**: Keep the default `Jenkinsfile`.
 9.  Click **Save**.
 
