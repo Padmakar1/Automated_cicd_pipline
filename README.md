@@ -17,7 +17,7 @@ This repository contains the infrastructure and code for a complete CI/CD pipeli
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/vibecoe/proj1
+    git clone https://github.com/<your-username>/Automated_cicd_pipline.git
     ```
 2.  **Set up Jenkins:**
     *   Run `docker-compose up -d` to start a local Jenkins instance.
@@ -56,7 +56,7 @@ The CI/CD pipeline is defined in the `Jenkinsfile` and consists of the following
 
 ```mermaid
 graph TD
-    A[Developer pushes code to GitLab] --> B{GitLab Webhook};
+    A[Developer pushes code to GitHub] --> B{GitHub Webhook};
     B --> C[Jenkins Pipeline];
     C --> D[Build Stage: Docker Build];
     D --> E[Test Stage: Run Tests];
@@ -68,7 +68,7 @@ graph TD
 ## Key Components
 
 *   **CI/CD Server:** Jenkins
-*   **Source Code Management:** GitLab
+*   **Source Code Management:** GitHub
 *   **Containerization:** Docker
 *   **Container Orchestration:** Kubernetes
 *   **Infrastructure as Code (IaC):** Terraform

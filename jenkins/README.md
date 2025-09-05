@@ -64,26 +64,26 @@ You need to add two sets of credentials to Jenkins:
 ## 5. Creating the Pipeline
 
 1.  On the Jenkins dashboard, click **New Item**.
-2.  Enter a name for your pipeline (e.g., `proj1-pipeline`).
+2.  Enter a name for your pipeline (e.g., `Automated_cicd_pipline-pipeline`).
 3.  Select **Pipeline** and click **OK**.
 4.  In the pipeline configuration page, go to the **Pipeline** section.
 5.  **Definition**: Select **Pipeline script from SCM**.
 6.  **SCM**: Select **Git**.
-7.  **Repository URL**: Enter the URL of your GitLab repository (e.g., `https://gitlab.com/vibecoe/proj1.git`).
+7.  **Repository URL**: Enter the URL of your GitHub repository (e.g., `https://github.com/<your-username>/Automated_cicd_pipline.git`).
 8.  **Script Path**: Keep the default `Jenkinsfile`.
 9.  Click **Save**.
 
-## 6. Configuring the GitLab Webhook
+## 6. Configuring the GitHub Webhook
 
 1.  **In Jenkins**:
     *   Go to your pipeline configuration.
-    *   Under **Build Triggers**, check **GitLab webhook trigger**.
-    *   Copy the GitLab webhook URL.
+    *   Under **Build Triggers**, enable the webhook trigger (or use Git plugin triggers).
+    *   Copy the Jenkins webhook URL.
 
-2.  **In GitLab**:
-    *   Go to your project's **Settings > Webhooks**.
-    *   Paste the Jenkins webhook URL in the **URL** field.
-    *   Select the **Push events** trigger.
+2.  **In GitHub**:
+    *   Go to your repository's **Settings > Webhooks**.
+    *   Click **Add webhook** and paste the Jenkins webhook URL in the **Payload URL** field.
+    *   Set **Content type** to `application/json` and select **Just the push event**.
     *   Click **Add webhook**.
 
-Now, whenever you push new code to your GitLab repository, Jenkins will automatically trigger the pipeline.
+Now, whenever you push new code to your GitHub repository, Jenkins will automatically trigger the pipeline.

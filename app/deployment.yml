@@ -1,20 +1,20 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: hello-world-deployment
+  name: automated-cicd-pipline-deployment
 spec:
   replicas: 2
   selector:
     matchLabels:
-      app: hello-world
+      app: automated-cicd-pipline
   template:
     metadata:
       labels:
-        app: hello-world
+        app: automated-cicd-pipline
     spec:
       containers:
-      - name: hello-world
-        image: vibecoe/hello-world:latest # Placeholder
+      - name: automated-cicd-pipline
+        image: <your-username>/Automated_cicd_pipline:latest # Placeholder
         ports:
         - containerPort: 80
 
@@ -22,10 +22,10 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: hello-world-service
+  name: automated-cicd-pipline-service
 spec:
   selector:
-    app: hello-world
+    app: automated-cicd-pipline
   ports:
     - protocol: TCP
       port: 80

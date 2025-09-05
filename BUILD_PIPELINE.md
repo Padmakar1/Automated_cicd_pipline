@@ -8,7 +8,7 @@ This task is to create a CI/CD pipeline for deploying applications to AWS. The p
 ## Key Components
 
 *   **CI/CD Server:** Jenkins
-*   **Source Code Management:** GitLab
+*   **Source Code Management:** GitHub
 *   **Containerization:** Docker
 *   **Container Orchestration:** Kubernetes
 *   **Infrastructure as Code (IaC):** Terraform
@@ -18,7 +18,7 @@ This task is to create a CI/CD pipeline for deploying applications to AWS. The p
 ## Acceptance Criteria
 
 *   A fully automated CI/CD pipeline is in place.
-*   The pipeline is triggered by code commits to GitLab.
+*   The pipeline is triggered by code commits to GitHub.
 *   The pipeline builds, tests, and deploys the application.
 *   Infrastructure is provisioned using Terraform.
 *   Server configuration is managed by Ansible.

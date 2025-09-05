@@ -28,7 +28,7 @@ module "eks" {
   version = "19.16.0"
 
   cluster_name    = "my-eks-cluster"
-  cluster_version = "1.27"
+  cluster_version = "1.28"
 
   vpc_id     = module.vpc.vpc_id
   subnet_ids = module.vpc.private_subnets

@@ -9,7 +9,7 @@ pipeline {
 
     environment {
         DOCKERHUB_CREDENTIALS = credentials('dockerhub-credentials')
-        DOCKER_IMAGE_NAME = "vibecoe/hello-world"
+    DOCKER_IMAGE_NAME = "<your-username>/Automated_cicd_pipline"
         KUBECONFIG = credentials('kubeconfig')
     }
 
